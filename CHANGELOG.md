@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## v2.0.1 (2026-12-14)
+
+### Changed
+- Python 3.14 is now supported: the `requires-python` upper bound (`< 3.14`)
+  is removed. All runtime dependencies resolve on 3.14 and the test suite
+  passes (same results as on 3.13).
 
 ### Fixed
 - `eoread.ancillary.nasa` and `eoread.ancillary.era5` no longer emit a
